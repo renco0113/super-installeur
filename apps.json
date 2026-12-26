@@ -1,0 +1,234 @@
+[
+  {
+    "id": "discord",
+    "name": "Discord",
+    "category": "Communication",
+    "method": "winget",
+    "packageId": "Discord.Discord",
+    "url": "https://discord.com/download",
+    "defaultSelected": true,
+    "requiresManualAuth": false
+  },
+  {
+    "id": "afterburner",
+    "name": "MSI Afterburner",
+    "category": "Outils",
+    "method": "manual",
+    "url": "https://www.msi.com/Landing/afterburner/graphics-cards",
+    "defaultSelected": true
+  },
+  {
+    "id": "riot",
+    "name": "Riot Client",
+    "category": "Jeux",
+    "method": "manual",
+    "url": "https://www.riotgames.com/",
+    "defaultSelected": true
+  },
+  {
+    "id": "valorant",
+    "name": "VALORANT",
+    "category": "Jeux",
+    "method": "manual",
+    "url": "https://playvalorant.com/",
+    "defaultSelected": true,
+    "dependsOn": [
+      "riot"
+    ]
+  },
+  {
+    "id": "epic",
+    "name": "Epic Games Launcher",
+    "category": "Jeux",
+    "method": "winget",
+    "packageId": "EpicGames.EpicGamesLauncher",
+    "url": "https://store.epicgames.com/download",
+    "defaultSelected": true
+  },
+  {
+    "id": "fortnite",
+    "name": "Fortnite",
+    "category": "Jeux",
+    "method": "manual",
+    "url": "https://www.fortnite.com/download",
+    "defaultSelected": true,
+    "dependsOn": [
+      "epic"
+    ]
+  },
+  {
+    "id": "steam",
+    "name": "Steam",
+    "category": "Jeux",
+    "method": "winget",
+    "packageId": "Valve.Steam",
+    "url": "https://store.steampowered.com/about/",
+    "defaultSelected": true
+  },
+  {
+    "id": "apex",
+    "name": "Apex Legends",
+    "category": "Jeux",
+    "method": "manual",
+    "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+    "defaultSelected": true,
+    "dependsOn": [
+      "steam"
+    ]
+  },
+  {
+    "id": "cs2",
+    "name": "Counter-Strike 2",
+    "category": "Jeux",
+    "method": "manual",
+    "url": "https://store.steampowered.com/app/730/CounterStrike_2/",
+    "defaultSelected": true,
+    "dependsOn": [
+      "steam"
+    ]
+  },
+  {
+    "id": "vencord",
+    "name": "Vencord",
+    "category": "Communication",
+    "method": "manual",
+    "url": "https://vencord.dev/",
+    "defaultSelected": false,
+    "dependsOn": [
+      "discord"
+    ]
+  },
+  {
+    "id": "opera",
+    "name": "Opera GX",
+    "category": "Internet",
+    "method": "winget",
+    "packageId": "Opera.OperaGX",
+    "url": "https://www.opera.com/gx",
+    "defaultSelected": true
+  },
+  {
+    "id": "opera-mods",
+    "name": "Mods Opera GX",
+    "category": "Personnalisation",
+    "method": "manual",
+    "url": "https://store.gx.me/",
+    "defaultSelected": false,
+    "dependsOn": [
+      "opera"
+    ]
+  },
+  {
+    "id": "7zip",
+    "name": "7-Zip",
+    "category": "Outils",
+    "method": "winget",
+    "packageId": "7zip.7zip",
+    "url": "https://www.7-zip.org/",
+    "defaultSelected": true
+  },
+  {
+    "id": "sharex",
+    "name": "ShareX",
+    "category": "Outils",
+    "method": "winget",
+    "packageId": "ShareX.ShareX",
+    "url": "https://getsharex.com/",
+    "defaultSelected": true
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA App",
+    "category": "Pilotes",
+    "method": "manual",
+    "url": "https://www.nvidia.com/en-us/software/nvidia-app/",
+    "defaultSelected": true
+  },
+  {
+    "id": "curseforge",
+    "name": "CurseForge",
+    "category": "Jeux",
+    "method": "winget",
+    "packageId": "Overwolf.CurseForge",
+    "url": "https://www.curseforge.com/download/app",
+    "defaultSelected": true
+  },
+  {
+    "id": "lively",
+    "name": "Lively Wallpaper",
+    "category": "Personnalisation",
+    "method": "winget",
+    "packageId": "rocksdanister.LivelyWallpaper",
+    "url": "https://www.rocksdanister.com/lively/",
+    "defaultSelected": false
+  },
+  {
+    "id": "everything",
+    "name": "Everything",
+    "category": "Outils",
+    "method": "winget",
+    "packageId": "voidtools.Everything",
+    "url": "https://www.voidtools.com/",
+    "defaultSelected": true
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "category": "Développement",
+    "method": "winget",
+    "packageId": "Microsoft.VisualStudioCode",
+    "url": "https://code.visualstudio.com/",
+    "defaultSelected": true
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Développement",
+    "method": "winget",
+    "packageId": "Python.Python.3.13",
+    "url": "https://www.python.org/downloads/",
+    "defaultSelected": true
+  },
+  {
+    "id": "node",
+    "name": "Node.js LTS",
+    "category": "Développement",
+    "method": "winget",
+    "packageId": "OpenJS.NodeJS.LTS",
+    "url": "https://nodejs.org/",
+    "defaultSelected": true
+  },
+  {
+    "id": "davinci",
+    "name": "DaVinci Resolve",
+    "category": "Création",
+    "method": "manual",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "defaultSelected": false
+  },
+  {
+    "id": "quant",
+    "name": "QUANT v1.24.1",
+    "category": "Outils",
+    "method": "manual",
+    "url": "https://github.com/noqter/QUANT/releases/tag/v1.24.1",
+    "defaultSelected": false
+  },
+  {
+    "id": "smooth",
+    "name": "Smooth",
+    "category": "Outils",
+    "method": "manual",
+    "url": "https://github.com/fursonek/smooth",
+    "defaultSelected": false
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft Launcher",
+    "category": "Jeux",
+    "method": "winget",
+    "packageId": "Mojang.MinecraftLauncher",
+    "url": "https://www.minecraft.net/download",
+    "defaultSelected": true
+  }
+]
