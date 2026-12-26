@@ -1,77 +1,31 @@
-# super-installeur
-Mon installateur automatique windows
+# Super Installeur
 
-# 🟢 Super Installeur
+Prototype personnel Windows — version 0.1.0.
 
-**Un installateur Windows personnalisé, simple et intelligent.**
+## Démarrage
+1. Extraire entièrement le dossier.
+2. Double-cliquer sur `start.cmd`.
+3. Réorganiser la file avec ↑ et ↓, puis sauvegarder l'ordre.
+4. Utiliser Play sur un logiciel pour démarrer sa tâche.
 
-Super Installeur est un projet personnel qui a pour objectif de faciliter la réinstallation et la configuration d'un PC Windows.
+## Prérequis
+- Windows 10/11.
+- Windows PowerShell 5.1 (intégré à Windows).
+- WinGet / App Installer pour les éléments marqués `winget`.
 
-Il permet de regrouper ses logiciels et ses jeux dans une seule interface graphique, de choisir leur ordre d'installation et de suivre leur progression.
+## Statuts
+- Orange : téléchargement / installation en cours.
+- Vert : terminé.
+- Rouge : arrêté, annulé ou en échec.
+- Violet : action utilisateur ou connexion requise.
 
-## ✨ Fonctionnalités prévues
+## Limites de ce prototype
+- Les entrées `manual` ouvrent leur page officielle : l'installation doit être effectuée par l'utilisateur, puis confirmée avec « Terminé ».
+- La pause réelle n'est pas prise en charge par tous les installateurs. Le bouton Pause arrête proprement le processus WinGet quand c'est possible ; il faudra relancer l'installation.
+- Le mode parallèle est limité à deux tâches dans cette version.
+- Certaines applications/identifiants WinGet peuvent changer ou ne pas être disponibles selon le PC. Vérifier les sources avant une installation.
+- Fortnite, Apex Legends et Counter-Strike 2 sont lancés via leurs launchers ; ce prototype n'automatise pas la connexion ni l'installation des jeux.
+- Le programme ne stocke aucun mot de passe.
 
-- Interface graphique moderne avec un thème sombre vert et noir.
-- File d'attente personnalisable, avec réorganisation des logiciels.
-- Installation automatique des logiciels compatibles.
-- Boutons individuels **Play, Pause et Stop**.
-- Possibilité de lancer plusieurs installations manuellement.
-- Détection des erreurs et des installations interrompues.
-- Gestion des connexions nécessitant une intervention humaine.
-- Suivi de la progression et journal des opérations.
-
-## 🎨 Signification des statuts
-
-| Couleur | Signification |
-|:---:|---|
-| 🟠 Orange | Téléchargement ou installation en cours |
-| 🟢 Vert | Installation terminée |
-| 🔴 Rouge | Arrêté, annulé ou en échec |
-| 🟣 Violet | En attente d'une connexion ou d'une action utilisateur |
-
-## 🖥️ Logiciels et jeux prévus
-
-Le catalogue comprendra notamment :
-
-- Discord et Vencord
-- Riot Client et VALORANT
-- Epic Games Launcher et Fortnite
-- Steam, Apex Legends et Counter-Strike 2
-- Opera GX et ses mods
-- NVIDIA App et MSI Afterburner
-- 7-Zip, ShareX et Everything
-- Visual Studio Code, Python et Node.js
-- DaVinci Resolve, CurseForge et Minecraft Launcher
-- Lively Wallpaper, QUANT et Smooth
-
-Cette liste pourra évoluer.
-
-## 🛠️ Technologies envisagées
-
-- PowerShell
-- Windows Forms
-- WinGet
-- GitHub
-
-L'objectif est de pouvoir démarrer le programme avec une seule commande PowerShell, sans devoir installer préalablement un environnement de développement.
-
-## 🚧 État du projet
-
-**Version : 0.1.0 — En développement**
-
-Le projet est actuellement en phase de conception et de développement. Les fonctionnalités présentées sont des objectifs et ne sont pas nécessairement toutes disponibles.
-
-## 🔒 Sécurité
-
-- Aucun mot de passe ne doit être enregistré dans le code.
-- Les connexions aux comptes restent sous le contrôle de l'utilisateur.
-- Les installations nécessitant des autorisations Windows peuvent demander une confirmation.
-- Les téléchargements doivent provenir de sources officielles ou vérifiées.
-
-## 📌 Projet personnel
-
-Super Installeur est développé pour un usage personnel sur Windows.
-
----
-
-*Développé avec ❤️ pour simplifier la configuration d'un PC Windows.*
+## Sécurité
+Ce prototype lance WinGet et des pages web officielles. Vérifie chaque source et chaque demande UAC. Ne lance pas un script distant sans l'avoir inspecté.
